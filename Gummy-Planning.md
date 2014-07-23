@@ -12,3 +12,5 @@ This also then requires the definition of the data store. The data store itself 
 * There will always be a channels member in the data store. Any channel specific data should be stored under the lowercase equivalent of the channel name. I.E. `$datastore->{channels}->{'#mlp-atg-alumni'}->{'last_active'}`
 * Any data that is unique to a single module should be stored in the modules member of the data store. Good practice would be to store it under your module's name I.E. `$datastore->{modules}->{activity_tracker}->{'enabled'}`
 * Module data that is channel specific and not shared should be stored in the modules member of the channel. I.E. `$datastore->{channels}->{'#mlp-atg-alumni'}->{modules}->{activity_tracker}->{$nick}`
+
+Past the central datastore, intermodule communication should be limited wherever possible. This means that commands and modules. Also important to remember is that IRSSI is going to load stuff in whatever order. It's important to check to make sure what you want is available and assume your events may go into oblivion. 
