@@ -4,11 +4,9 @@ This, however, requires some thinking and documentation. Architecturally the bot
 
 First, and most important one is the introduction of a new signal and it's associated syntax:
 
-    "gummy command" SERVER_REC, WINDOW_REC, DATASTORE_REC, char *target, char *nick, char *data
+    "gummy command" SERVER_REC, WINDOW_REC, char *target, char *nick, char *data
 
-This mirrors exactly the current arguments passed to commands with the exception of the DATASTORE_REC. This will be a blessed reference to the current central data store.
-
-This also then requires the definition of the data store. The data store itself will follow the following rules:
+This mirrors exactly the current arguments passed to commands.This also then requires the definition of a data store. The data store will always be at Irssi::Script::gb->{datastore} The data store itself will follow the following rules:
 * There will always be a channels member in the data store. Any channel specific data should be stored under the lowercase equivalent of the channel name. I.E. `$datastore->{channels}->{'#mlp-atg-alumni'}->{'last_active'}`
 * Any data that is unique to a single module should be stored in the modules member of the data store. Good practice would be to store it under your module's name I.E. `$datastore->{modules}->{activity_tracker}->{'enabled'}`
 * Module data that is channel specific and not shared should be stored in the modules member of the channel. I.E. `$datastore->{channels}->{'#mlp-atg-alumni'}->{modules}->{activity_tracker}->{$nick}`
