@@ -1,3 +1,3 @@
-Welcome to the Gummybot wiki!
+Welcome to the Gummybot wiki! The best place to get started is with the [[Commands]].
 
-For the moment this is mostly just a place for me to work on planning out [[the future of Gummy|Gummy Planning]], but please feel free to contribute some documentation as well.
+However, if you want to see where my brain is at, you can also check out [[Gummy Planning]].
