@@ -1,4 +1,4 @@
-Gummy is capable of a great many things. Below is the list of various commands and how to use them,
+Gummy is capable of a great many things. Below is the list of various commands and how to use them.
 
 #Table of Contents#
 
