@@ -8,7 +8,7 @@ Text in angle brackets means you need to replace this with some value. The text 
 Something in square brackets means that thing is optional. This may be a value, like `[<value>]` or a literal word like `[private]`.
 
     Thing1 | Thing2
-Items separated by a pipe character (that's the '|' thing) are choices. You can only pick one of them.
+Items separated by a pipe character (that's the `|` thing) are choices. You can only pick one of them.
 
 #Command List#
 Below is the list of various commands you can send to Gummy. He can do a lot of stuff, so I've broken it down into groups.
