@@ -24,7 +24,7 @@ Sets your automatic greeting text to `<text>`. This will be sent every time you 
 If you send autogreet without `<text>`, Gummy will clear your autogreet.
 
 ###`link create | join <nick to join> | auth <nick to approve> | leave`###
-
+Links two usernames together to allow joint delivery of memos. See [Nick Linking](Nick-Linking) for more discussion.
 
 nom [<target>]
 crickets
