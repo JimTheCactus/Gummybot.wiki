@@ -1,0 +1,19 @@
+Gummy’s memo system is fairly complex and allows for a wide range of tasks. Below are a few neat things you can do with it.
+
+###Basic memos###
+Simply sending `!gb memo <target> <text>` will cause gummy to memo someone the next time they speak in the channel or talk to gummy directly. If they’re a part of a group, it will deliver the memo to any nickname in that group. You can suppress this behavior and make him send the memo to just that one nickname by starting the nickname with a ‘-’.
+
+For example:  
+`!gb memo ForwardBias Yo dawg` This will deliver to ForwardBias and ForwardBias|drawing  
+`!gb memo -ForwardBias Yo dawg` This only will be delivered to ForwardBias and not ForwardBias|drawing  
+###Private Memos###
+Gummy is capable of delivering memos directly to someone via a PM. To send a private memo, simply PM gummy the memo command.
+
+For example:  
+`/msg Gummybot !gb memo ForwardBias Sounds good, let’s meet at my place at 7:00.`
+
+###Delivery Notices###
+Gummy will send a delivery notice any time a memo is delivered to someone in a place he doesn’t believe you can see it. All private memos will produce a delivery notice, and if you’re not logged into the channel when the memo was delivered, a delivery notice will be sent to you as well.
+
+###Checking for Memos Privately###
+Gummy can be PMed with the word `ping` and he will respond with pong. With that said though, this counts as a message for memo delivery, so you can use it to make Gummy deliver any memos for you without having to actively speak in the channel, or even join it!
