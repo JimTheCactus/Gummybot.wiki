@@ -1,3 +1,6 @@
+#Table of Contents#
+[Syntax](#command-list)
+
 #Syntax#
 Commands in this list follow a fairly basic syntax with a couple of basic notations.
 
