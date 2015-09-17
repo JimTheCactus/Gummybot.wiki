@@ -16,7 +16,7 @@ Below is the list of various commands you can send to Gummy. He can do a lot of 
 ##Channel Support Functions##
 
 ###`memo <target> <text>`###
-Sends a memo with `<text>` in it to `<target>`. Please see the [Memos article](Memos) for more discussion.
+Sends a memo with `<text>` in it to `<target>`. Please see the [[Memos article|Memos]] for more discussion.
 
 ###`autogreet [<text>]`###
 Sets your automatic greeting text to `<text>`. This will be sent every time you log in to the channel as your current nick or change to it... So long as you wait long enough between logging in/changing nicks.
@@ -24,7 +24,7 @@ Sets your automatic greeting text to `<text>`. This will be sent every time you 
 If you send autogreet without `<text>`, Gummy will clear your autogreet.
 
 ###`link create | join <nick to join> | auth <nick to approve> | leave`###
-Links two usernames together to allow joint delivery of memos. See [Nick Linking](Nick-Linking) for more discussion.
+Links two usernames together to allow joint delivery of memos. See [[Nick Linking]] for more discussion.
 
 ###`aka <nick>`###
 Lists any known static aliases for a given `<nick>` as well as the last 5 nicks Gummy has seen the person use.
@@ -66,8 +66,10 @@ Causes Gummy to emote `<action>` on `<channel>`.
 
 ##Bot Support Commands##
 ###`help [<command>]`###
+Causes Gummy to emit the list of commands he knows, or information about a specific `<command>`.
 ###`ping`###
+Causes Gummy to do emit `pongs.` if sent in a private message. Useful for checking for memos.
 ###`ver`###
-###`yourip`###
+Causes Gummy to reports his version.
 ###`off`###
 Can only be run by a channel op. Causes Gummy to shutdown. Once shutdown he must be restarted from the console, so use this command with care!
