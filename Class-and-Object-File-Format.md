@@ -46,7 +46,7 @@ Then add the following class to `classes`
     [rainbowcolors]
         file=colors.txt
 
-Going forward, gummy will now substitute one of the colors of the rainbow whenever %rainbowcolors would be sent by Gummy, such as in a say:
+Going forward, gummy will now substitute one of the colors of the rainbow whenever `%rainbowcolors` would be sent by Gummy, such as in a say:
 
     < Forward Bias> !gb say My favorite color is %rainbowcolors.
     < Gummybot> Nom! (My favorite color is green.)
