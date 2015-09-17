@@ -1,7 +1,14 @@
-#Table of Contents#
-[Syntax](#command-list)
+Gummy is capable of a great many things. Below is the list of various commands and how to use them,
 
-#Syntax#
+#Table of Contents#
+
+* [Nomenclature](#nomenclature)
+* [Command List](#command-list)
+  * [Channel Support Functions](#channel-support-functions)
+  * [Fun Things](#fun-things)
+  * [Bot Support Commands](#bot-support-commands)
+
+#Nomenclature#
 Commands in this list follow a fairly basic syntax with a couple of basic notations.
 
     <value>
@@ -17,6 +24,7 @@ Items separated by a pipe character (that's the `|` thing) are choices. You can 
 Below is the list of various commands you can send to Gummy. He can do a lot of stuff, so I've broken it down into groups.
 
 ##Channel Support Functions##
+These commands are designed to make it easier to participate in the channel and communicate with the various people effectively.
 
 ###`memo <target> <text>`###
 Sends a memo with `<text>` in it to `<target>`. Please see the [[Memos article|Memos]] for more discussion.
@@ -42,37 +50,55 @@ Causes Gummy to emit the last time he heard from `<nick>`.
 Causes Gummy to hand out sunglasses to `<channel>` or the current channel and PM you everyone he's see talk in the last 10 minutes. `awwyeah` causes him to produce that list directly in the channel.
 
 ##Fun Things##
+These commands don't help you communicate any easier, but they're sure fun to use.
+
 ###`say <text>`###
 Causes Gummy to say `<text>`.
+
 ###`do <action>`###
 Causes Gummy to emote `<action>`.
+
 ###`roll <dice> <sides>`###
 Causes Gummy to roll `<dice>` dice with `<sides>` on them.
+
 ###`nom [<target>]`###
 Causes Gummy to latch on to your tail, or the tail of `<target>` if you provided one.
+
 ###`getitoff`###
 Causes Gummy to let go of any tails he nommed on to.
+
 ###`om [add <text> | nom | skippy]`###
 Causes Gummy to ponder the universe. Use `add <text>` to suggest a new contemplation, `nom` to contemplate the inner wisdom of nom, and `skippy` to return the a nugget of wisdom from Specialist Skippy.
-###`crickets`###
-Causes Gummy to take notice of the crickets.
-###`dance`###
-Causes Gummy to shake his groove thang!
+
 ###`whoswho`###
 Causes Gummy to return a link to the list of known Tumblrs.
+
+###`crickets`###
+Causes Gummy to take notice of the crickets.
+
+###`dance`###
+Causes Gummy to shake his groove thang!
+
 ###`isskynet()`###
 Causes Gummy to verify whether he is or is not Skynet.
+
 ###`telesay <channel> <text>`###
 Causes Gummy to say `<text>` on `<channel>`.
+
 ###`teledo <channel> <action>`###
 Causes Gummy to emote `<action>` on `<channel>`.
 
 ##Bot Support Commands##
+These commands help you to interact with Gummy himself.
+
 ###`help [<command>]`###
 Causes Gummy to emit the list of commands he knows, or information about a specific `<command>`.
+
 ###`ping`###
 Causes Gummy to do emit `pongs.` if sent in a private message. Useful for checking for memos.
+
 ###`ver`###
 Causes Gummy to reports his version.
+
 ###`off`###
 Can only be run by a channel op. Causes Gummy to shutdown. Once shutdown he must be restarted from the console, so use this command with care!
