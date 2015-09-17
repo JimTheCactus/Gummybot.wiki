@@ -1,12 +1,22 @@
-Gummy is capable of a great many things. Below is the list of various commands and how to use them.
+Gummy is capable of a great many things. This page covers the list of various commands, how you can send them, and how Gummy will respond.
 
 #Table of Contents#
 
+* [Sending Commands](#sending-commands)
 * [Nomenclature](#nomenclature)
 * [Command List](#command-list)
   * [Channel Support Functions](#channel-support-functions)
   * [Fun Things](#fun-things)
   * [Bot Support Commands](#bot-support-commands)
+
+#Sending Commands#
+Gummybot can be sent commands in a couple of different ways. The most common way is to send `!gb <command> [<options>]` in the channel he's a part of. For example, to send a memo to R0x0rB0b, you would type `!gb memo R0x0rB0b Sick nickname bro!`.
+
+The `!gb` is the prefix, `memo` is the command, and everything else are the options for the command. `!gb` is the shortest prefix, but However, Gummy can also understand several others including `!gummy`,`!gummybot`, `gummybot,`, and `gummybot:`.
+
+However, you can also reach Gummy via PM. If you do, those prefixes will still work, *but you can also use none at all!* For example `/msg gummybot memo ForwardBias Hey! It's not working again!` is the same as `/msg gummybot !gb memo ForwardBias Hey! It's not working again!` Several commands behave differently if you talk to Gummy via PM (like the `memo` command,) so check the commands to see what other cool things you can do in secret!
+
+<stuff goes here. Talk about direct, PM, etc.> 
 
 #Nomenclature#
 Commands in this list follow a fairly basic syntax with a couple of basic notations.
