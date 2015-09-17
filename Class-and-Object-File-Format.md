@@ -1,4 +1,4 @@
-The classes file and the Object files (contained in funstuff/sub/pony.d) are both INI-like files.
+The classes file (`funstuff/sub/classes`) and the Object files (contained in `funstuff/sub/pony.d/`) are both INI-like files.
 
 ##Object Files##
 Object files follow the format shown below:
