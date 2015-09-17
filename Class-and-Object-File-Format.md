@@ -29,7 +29,7 @@ A given class should have at least one of `line` or `file`, though it can have b
 `line` should be a space-delimited list of flags that are required to be a part of this class. You can use an ! in front of a flag to indicate that items with this flag are NOT part of this class. For example, we can select just adult horses with the `line`:
 
     [adulthorse]
-        line=horse !foal
+    line=horse !foal
 
 'file' behaves a bit differently. `file` should be a single filename, without any path information. This will load a file from the `funstuff/subs` folder and add each non-blank line to the associated class. As an example, to load quick set of colors in, create a file called `funstuff/subs/colors.txt` and put the following in it:
 
@@ -44,7 +44,7 @@ A given class should have at least one of `line` or `file`, though it can have b
 Then add the following class to `classes`
 
     [rainbowcolors]
-        file=colors.txt
+    file=colors.txt
 
 Going forward, gummy will now substitute one of the colors of the rainbow whenever `%rainbowcolors` would be sent by Gummy, such as in a say:
 
