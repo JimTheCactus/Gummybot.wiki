@@ -26,14 +26,21 @@ If you send autogreet without `<text>`, Gummy will clear your autogreet.
 ###`link create | join <nick to join> | auth <nick to approve> | leave`###
 Links two usernames together to allow joint delivery of memos. See [Nick Linking](Nick-Linking) for more discussion.
 
+###`aka <nick>`###
+Lists any known static aliases for a given `<nick>` as well as the last 5 nicks Gummy has seen the person use.
+
+###`remindme <delay time> <time units> <message>`###
+Causes Gummy to remind you about something after a specified amount of `<delay time>`. `<time units>` can be `m` for minutes, `h` for hours, or `d` for days. If you're online you'll be notified immediately, otherwise you will receive a memo next time you're active.
+
+###`seen [<channel>] <nick>`###
+Causes Gummy to emit the last time he heard from `<nick>`.
+
 nom [<target>]
 crickets
 do <action>
 off
 roll <dice> <sides>
 teledo <channel> <action>
-seen [<channel>] <nick>
-remindme <delay time> <time units> <message>
 getitoff
 isskynet()
 help [<command>]
@@ -43,8 +50,6 @@ yourip
 ver
 coolkids [<channel> | awwyeah]
 om [add <text> | nom | skippy]
-memo <target> <text>
 ping
 dance
 whoswho
-aka <nick>
