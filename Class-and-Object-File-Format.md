@@ -6,12 +6,12 @@ Object files follow the format shown below:
     ; I'm a comment
     # I'm also a comment
     [Object Name]
-        flags=<flag 1> <flag 2> ... <flag n>
+    flags=<flag 1> <flag 2> ... <flag n>
 
 Object files map names to classes by way of flags. Each flag entry indicates a group that is normally considered to be a part of. For example a chair might look like the following
 
     [chair]
-        flags=unliving haslegs furniture
+    flags=unliving haslegs furniture
 
 You can have multiple object files to help keep things tidy. Simply place the files in pony.d and they'll all be loaded in. Duplicates will behave strangely unless they're identical, so make sure you only name an object once across all of the files.
 
@@ -21,8 +21,8 @@ Class files follow the format shown below.
     ; I'm a comment
     # I'm also a comment
     [classname]
-        line=<flag 1> !<flag 2> ... <flag n>
-        file=<filename>
+    line=<flag 1> !<flag 2> ... <flag n>
+    file=<filename>
 
 A given class should have at least one of `line` or `file`, though it can have both and you will get the cumulative behavior.
 
