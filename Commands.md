@@ -2,10 +2,10 @@
 Commands in this list follow a fairly basic syntax with a couple of basic notations.
 
     <value>
-Text in angle brackets means you need to replace this with some value. The text tells you what that value should be
+Text in angle brackets means you need to replace this with some value. The text tells you what that value should be.
 
     [optional thing]
-Something in square brackets means that thing is optional. This may be a value, like [<value>] or a literal word like [private].
+Something in square brackets means that thing is optional. This may be a value, like `[<value>]` or a literal word like `[private]`.
 
     Thing1 | Thing2
 Items separated by a pipe character (that's the '|' thing) are choices. You can only pick one of them.
@@ -35,21 +35,39 @@ Causes Gummy to remind you about something after a specified amount of `<delay t
 ###`seen [<channel>] <nick>`###
 Causes Gummy to emit the last time he heard from `<nick>`.
 
-nom [<target>]
-crickets
-do <action>
-off
-roll <dice> <sides>
-teledo <channel> <action>
-getitoff
-isskynet()
-help [<command>]
-say <text>
-telesay <channel> <text>
-yourip
-ver
-coolkids [<channel> | awwyeah]
-om [add <text> | nom | skippy]
-ping
-dance
-whoswho
+###`coolkids [<channel> | awwyeah]`###
+Causes Gummy to hand out sunglasses to `<channel>` or the current channel and PM you everyone he's see talk in the last 10 minutes. `awwyeah` causes him to produce that list directly in the channel.
+
+##Fun Things##
+###`say <text>`###
+Causes Gummy to say `<text>`.
+###`do <action>`###
+Causes Gummy to emote `<action>`.
+###`roll <dice> <sides>`###
+Causes Gummy to roll `<dice>` dice with `<sides>` on them.
+###`nom [<target>]`###
+Causes Gummy to latch on to your tail, or the tail of `<target>` if you provided one.
+###`getitoff`###
+Causes Gummy to let go of any tails he nommed on to.
+###`om [add <text> | nom | skippy]`###
+Causes Gummy to ponder the universe. Use `add <text>` to suggest a new contemplation, `nom` to contemplate the inner wisdom of nom, and `skippy` to return the a nugget of wisdom from Specialist Skippy.
+###`crickets`###
+Causes Gummy to take notice of the crickets.
+###`dance`###
+Causes Gummy to shake his groove thang!
+###`whoswho`###
+Causes Gummy to return a link to the list of known Tumblrs.
+###`isskynet()`###
+Causes Gummy to verify whether he is or is not Skynet.
+###`telesay <channel> <text>`###
+Causes Gummy to say `<text>` on `<channel>`.
+###`teledo <channel> <action>`###
+Causes Gummy to emote `<action>` on `<channel>`.
+
+##Bot Support Commands##
+###`help [<command>]`###
+###`ping`###
+###`ver`###
+###`yourip`###
+###`off`###
+Can only be run by a channel op. Causes Gummy to shutdown. Once shutdown he must be restarted from the console, so use this command with care!
