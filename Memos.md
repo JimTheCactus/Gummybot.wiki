@@ -12,6 +12,8 @@ Gummy is capable of delivering memos directly to someone via a PM. To send a pri
 For example:  
 `/msg Gummybot !gb memo ForwardBias Sounds good, let’s meet at my place at 7:00.`
 
+This will deliver directly to ForwardBias (or another nick in his nickgroup) via PM next time Gummy sees him say something in channel or he talks with Gummy directly.
+
 ###Delivery Notices###
 Gummy will send a delivery notice any time a memo is delivered to someone in a place he doesn’t believe you can see it. All private memos will produce a delivery notice, and if you’re not logged into the channel when the memo was delivered, a delivery notice will be sent to you as well.
 
