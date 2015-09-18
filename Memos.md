@@ -1,7 +1,7 @@
 Gummy’s memo system is fairly complex and allows for a wide range of tasks. Below are a few neat things you can do with it.
 
 ###Basic memos###
-Simply sending `!gb memo <target> <text>` will cause gummy to memo someone the next time they speak in the channel or talk to gummy directly. If they’re a part of a group, it will deliver the memo to any nickname in that group. You can suppress this behavior and make him send the memo to just that one nickname by starting the nickname with a ‘-’.
+Simply sending `!gb memo <target> <text>` will cause gummy to memo someone the next time they speak in the channel or talk to gummy directly. If they’re a part of a group, it will deliver the memo to any nickname in that group. You can suppress this behavior and make him send the memo to just that one nickname by starting the nickname with a `-`.
 
 For example:  
 `!gb memo ForwardBias Yo dawg` This will deliver to ForwardBias and ForwardBias|drawing  
