@@ -19,3 +19,11 @@ Gummy will send a delivery notice any time a memo is delivered to someone in a p
 
 ###Checking for Memos Privately###
 Gummy can be PMed with the word `ping` and he will respond with pong. With that said though, this counts as a message for memo delivery, so you can use it to make Gummy deliver any memos for you without having to actively speak in the channel, or even join it!
+
+###Aggressive Memos###
+*(Dev Only)* Gummy can be told to deliver memos aggressively, meaning that he will deliver them the moment he sees someone log in or change to the specified nickname. This can make it easier to deliver memos to lurkers, but runs the risk of delivering a memo to someone who isn't at the keyboard and simply had a connection issue.
+
+To do an aggressive memo, put an exclamation mark between the memo command and the nickname
+
+For example:  
+`!gb memo ! ForwardBias Yo dawg` Will deliver to ForwardBias (or anyone in his nick group) as soon as he logs in.  
