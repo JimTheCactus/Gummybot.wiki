@@ -1,6 +1,6 @@
 The classes file (`funstuff/sub/classes.ini`) and the Object files (contained in `funstuff/sub/pony.d/`) are both INI-like files.
 
-##Object Files##
+## Object Files
 Object files follow the format shown below:
 
     ; I'm a comment
@@ -15,7 +15,7 @@ Object files map names to classes by way of flags. Each flag entry indicates a g
 
 You can have multiple object files to help keep things tidy. Simply place the files in pony.d and they'll all be loaded in. Duplicates will behave strangely unless they're identical, so make sure you only name an object once across all of the files.
 
-##Class Files##
+## Class Files
 Class files follow the format shown below.
 
     ; I'm a comment
